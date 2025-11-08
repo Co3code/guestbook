@@ -1,0 +1,8 @@
+# Ignore the file that stores messages
+submissions.txt
+
+# Optional: ignore system/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
